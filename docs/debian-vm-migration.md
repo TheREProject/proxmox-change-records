@@ -57,7 +57,7 @@ Create a VM with the same firmware type, a VirtIO SCSI disk at least as large as
 | Test | Result |
 |---|---|
 | VM runs on Proxmox from the 12 GB disk | Pass |
-| Network working after the move; settings changed and were updated | Pass |
+| Network working after the move, with a new IP address and interface name | Pass |
 | Certificate renewal | Pass |
 | PBS backup completes | Pass |
 | Test restore from PBS | Pass |
